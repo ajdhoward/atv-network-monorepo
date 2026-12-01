@@ -28,7 +28,7 @@ jobs:
           java-version: "17"
       # Gradle from the official action instead of a committed wrapper jar: the
       # version is pinned here and no binary enters the repository.
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: "8.9"
       - name: Install the SDK packages the build needs
